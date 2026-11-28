@@ -1,0 +1,11 @@
+.env
+state/
+reports/
+logs/
+data_cache/
+dashboard_kr.html
+__pycache__/
+.pytest_cache/
+
+.DS_Store
+.gitignore.bak

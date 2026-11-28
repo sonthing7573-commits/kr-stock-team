@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+requests>=2.28
+finance-datareader>=0.9.90
+pykrx>=1.2
+pytest>=7
